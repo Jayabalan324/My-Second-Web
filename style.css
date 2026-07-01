@@ -1,0 +1,22 @@
+ul li{
+    list-style: none;
+    display: inline-block;
+    padding-left: 20px;
+    font-weight: bold;
+}
+.banner{
+    background-repeat: no-repeat;
+    background-position:center;
+    background-size: cover;
+    height: 100vh;
+    width:auto;
+}
+
+.nav{
+    background-color:bisque ;
+    background-position: center;
+    background-size: cover;
+    z-index: index;
+    
+
+}
